@@ -11,18 +11,38 @@ namespace MiniProjects
         }
 
 
-        static void Start()
+        public static void Start()
         {
-            Console.WriteLine("Welcome to this program, this program will be covering 3 proejct set out from the C# foundational course");
+            Console.Clear();
+            Console.WriteLine("Welcome to this program,\nthis program will be covering 3 project set out from the C# foundational course");
             Console.WriteLine("Please choose one of the projects from below");
 
 
-            Console.WriteLine("1.Integer Input Validation ------------- 4. View Requirements");
-            Console.WriteLine("2.String Input Validation -------------- 5. View Requirements");
-            Console.WriteLine("3.String Array Process Processing ------ 6. View Requirements");
+            Console.WriteLine("\n1.Integer Input Validation ------------- 4. View Requirements");
+            Console.WriteLine("\n2.String Input Validation -------------- 5. View Requirements");
+            Console.WriteLine("\n3.String Array Process Processing ------ 6. View Requirements");
 
-
+            Input();
         }
 
+        public static void Input()
+        {
+            while(true)
+            {
+            ConsoleKeyInfo input = Console.ReadKey(true);
+
+                switch(input.KeyChar)
+                {
+                    case '1': break;
+                    case '2': break;
+                    case '3': break;
+                    case '4': Console.Clear(); Files.OutputFile("./TextFiles/Requirements1.md");  Console.ReadKey(); Start(); break;
+                    case '5': Console.Clear(); Files.OutputFile("./TextFiles/Requirements2.md"); Console.ReadKey(); Start(); break; 
+                    case '6': Console.Clear(); Files.OutputFile("./TextFiles/Requirements3.md");  Console.ReadKey(); Start(); break; 
+                }
+
+                Console.WriteLine("Invalid Input, try agaain");
+            }
+        }
     }
 }
