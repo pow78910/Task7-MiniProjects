@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Task7-MiniProjects")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9de7417d95fe8db9a2a5d5eac3033087c79ed716")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+edfb6a7edf0a0ebe0bf4a40b68fc34aadb15b14f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Task7-MiniProjects")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Task7-MiniProjects")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

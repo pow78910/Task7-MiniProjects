@@ -33,15 +33,15 @@ namespace MiniProjects
 
                 switch(input.KeyChar)
                 {
-                    case '1': break;
-                    case '2': break;
-                    case '3': break;
+                    case '1': Task1.Start(); break;
+                    case '2': Task2.Start();  break;
+                    case '3': Task3.Start();  break;
                     case '4': Console.Clear(); Files.OutputFile("./TextFiles/Requirements1.md");  Console.ReadKey(); Start(); break;
                     case '5': Console.Clear(); Files.OutputFile("./TextFiles/Requirements2.md"); Console.ReadKey(); Start(); break; 
                     case '6': Console.Clear(); Files.OutputFile("./TextFiles/Requirements3.md");  Console.ReadKey(); Start(); break; 
                 }
 
-                Console.WriteLine("Invalid Input, try agaain");
+                Console.WriteLine("Invalid Input, try again");
             }
         }
     }

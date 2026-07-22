@@ -1,6 +1,5 @@
 1. Your solution must include either a do-while or while iteration.
 2. Before the iteration block: your solution must use a Console.WriteLine() statement to prompt the user for one of three role names: Administrator, Manager, or User.
-
 3. Inside the iteration block:
 
 a. Your solution must use a Console.ReadLine() statement to obtain input from the user.
